@@ -33,9 +33,12 @@ Gaya sentripetal (N)            : 4.9348
 ```
 
 ## Anggota kelompok
-| Nama | NIM | Peran |
-|---|---|---|
-| ... | ... | ... |
+| Nama | NIM | 
+| Chayara Zulfa | 2610932013 |
+| Melsa Sigianto Putri | 2610933019 | 
+| Syifa Aulia Rasca | 2610933027 |
+| Ferdy Adam Kusuma | 2610932041 | 
+| Rasyid Nur Ridha | 2610933003 | 
 
 ## Lisensi
 Dibuat untuk keperluan tugas kuliah.
